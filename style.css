@@ -1,0 +1,26 @@
+body{
+    background-color: rgba(97, 171, 218, 0.389);
+}
+.call-me{
+    background-color: rgb(108, 101, 159);
+}
+
+.ViewCv{
+    background-color: white;
+
+}
+.past-work{
+    background-color: lightcyan;
+}
+#intro{
+    background-color: rgb(114, 114, 112);
+}
+ul .keen_eye{
+    background-color: grey;
+}
+.here , .five{
+    background-color: rgb(111, 194, 206);
+}
+li.deliver{
+    background-color: rgb(173, 157, 133);
+}
